@@ -1,0 +1,337 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #334155;
+    padding: 26px 14px;
+    width: 85%;
+    margin: 0 auto;
+}
+
+.clear {
+    clear: both;
+}
+/*==================================*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Start Header ===== */
+.header {
+    background-color: #144277;
+    color: #ffffff;
+    padding: 40px 24px;
+    text-align: center;
+    border-radius: 14px;
+    margin-bottom: 24px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: 400;
+    color: #ffffff99;
+    margin-bottom: 24px;
+}
+
+.links a {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 4px 4px;
+    border: 1px solid #ffffff88;
+    border-radius: 25px;
+    background-color: #305987;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 450;
+    text-decoration: none;
+}
+
+.links a:hover {
+    background-color: #4c6f98;
+}
+
+.About,
+.skills,
+.experience {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: bold;
+    color: #144277;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+/* ===== End Header =======*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====  Start About Me ===== */
+.About img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.about-me {
+    text-align: left;
+}
+
+.about-me p {
+    font-size: 15px;
+    margin: 1%;
+}
+
+.about-me strong {
+    color: #093970;
+}
+
+.github a {
+    display: inline-block;
+    margin:1%;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #0066b2;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #005091;
+}
+
+/* ===== End About Me ===== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Start Skills ===== */
+.skills-intro {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.card {
+    float: left;
+    width: 200px;
+    margin:  1% 15px;
+    padding: 20px 20px;
+}
+
+.skills-container h4 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0066b2;
+    margin-bottom: 10px;
+}
+
+.skills-container p {
+    font-size: 15px;
+}
+/* ===== End Skills ===== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Start Experience ===== */
+.exp-item {
+    background-color: #f8fafc;
+    border-left: 4px solid #0066b2;
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+}
+.exp-img{
+    float: left;
+    width: 50px;
+    height: 50px;
+    margin-right: 16px;
+    border: 1px;
+
+}
+.exp-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.exp-header {
+    margin-bottom: 18px;
+}
+
+.exp-meta {
+    margin-left: 75px;
+}
+
+.exp-meta h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.exp-company {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0066b2;
+    margin-bottom: 2px;
+}
+
+.exp-date {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.exp-p { 
+    font-size: 12px;
+    color: #475569;
+}
+/* ===== End Experience ===== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Start Contact Me ===== */
+.contact {
+    background-color: #144277;
+    color: #ffffff;
+    padding: 25px 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.contact h3 {
+    color: #ffffff;
+    border-bottom: 1px solid #3e6490;
+}
+
+.contact p {
+    font-size: 15px;
+    color: #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.contact-links a {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 4px 6px;
+    border: 1px ;
+    border-radius: 15px;
+    background-color: #305987;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* ===== End Contact Me ===== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== Start END ===== */
+.End {
+    background-color: #08182b;
+    color: #ffffff;
+    padding: 25px 25px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.End span {
+    color: #60a5fa;
+    font-weight: bold;
+}
+/* ===== End END ===== */
